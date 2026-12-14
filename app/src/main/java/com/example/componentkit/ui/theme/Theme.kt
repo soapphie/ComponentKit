@@ -87,7 +87,7 @@ private val LightColors = lightColorScheme(
 )
 
 @Composable
-fun ComponentKitTheme(
+fun AppTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     dynamicColor: Boolean = true,
     content: @Composable () -> Unit,
@@ -108,13 +108,3 @@ fun ComponentKitTheme(
     )
 }
 
-@Composable
-fun AppTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit,
-) = ComponentKitTheme(
-    darkTheme = darkTheme,
-    dynamicColor = dynamicColor,
-    content = content,
-)
